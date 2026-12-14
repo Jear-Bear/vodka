@@ -534,7 +534,7 @@ export default {
   "Error": "エラー",
   "Exit": "終了",
   "Experimental": "試験的",
-  "Experimental DLSS 5 lighting and detail for RTX 50 cards. Needs an upscaler and NVIDIA's signed nvngx_dlssnr.dll in the dlss folder. Costs FPS.": "RTX 50 カード向けの試験的な DLSS 5 のライティングとディテール強化です。アップスケーラーと、dlss フォルダー内の NVIDIA 署名付き nvngx_dlssnr.dll が必要です。FPS が低下します。",
+  "Experimental DLSS 5 lighting and detail, off by default. Requires native Windows, a current driver and an active upscaler. Get Runtimes under System. RTX 50 uses NVIDIA-signed dlss/nvngx_dlssnr.dll. RTX 20/30/40 uses unsigned openNR dlss-nr-compat/nvngx_dlssnr.dll, verified by SHA-256. Reduces FPS and uses more VRAM.": "試験的な DLSS 5 のライティングとディテール強化です (既定ではオフ)。ネイティブの Windows、最新のドライバー、有効なアップスケーラーが必要です。ランタイムは「システム」で入手してください。RTX 50 では NVIDIA 署名付きの dlss/nvngx_dlssnr.dll を使用します。RTX 20/30/40 では、SHA-256 で検証済みの署名なし openNR dlss-nr-compat/nvngx_dlssnr.dll を使用します。FPS が低下し、VRAM の使用量が増えます。",
   "Experimental, game build 1.0.2.1 only. Off: no dark vignette when aiming or moving fast; the exposure then stays as it is too.": "試験的、ゲームビルド 1.0.2.1 のみ。オフ: エイム時や高速移動時に暗いビネットが表示されず、露出もそのままになります。",
   "Experimental, partial: if square blocks show, turn it back on. Off: the top, bottom and sides are not darkened.": "試験的、部分的な対応です。四角いブロックが表示される場合はオンに戻してください。オフ: 上下左右の端が暗くなりません。",
   "Experimental. Off: no depth-of-field blur, everything stays in focus.": "試験的。オフ: 被写界深度のぼかしがなくなり、すべてにピントが合います。",
